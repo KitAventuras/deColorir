@@ -665,6 +665,7 @@
     .hero-image-wrap{order:-1;}
     .cards-grid, .preview-grid, .bonus-grid, .testimonials-grid{grid-template-columns:1fr 1fr; gap:14px;}
     .steps-grid{grid-template-columns:1fr 1fr; gap:14px;}
+    .wa-grid{grid-template-columns:1fr; gap:16px;}
     .section{padding:44px 0;}
     .section-title{font-size:22px;}
   }
@@ -673,6 +674,11 @@
     .steps-grid{grid-template-columns:1fr 1fr;}
     .book-mock{width:220px;}
     .btn-cta{font-size:15px; padding:14px 22px;}
+    .wa-body{min-height:0; padding:14px 12px;}
+    .wa-header{padding:10px 12px;}
+    .wa-header .wa-avatar{width:30px; height:30px;}
+    .receive-card, .offer-card{padding:24px 20px;}
+    .offer-price{font-size:32px;}
   }
 
   /* CAROUSEL - PRODUTOS PRINCIPAIS */
@@ -1097,7 +1103,7 @@
     <div class="wa-grid">
       <div class="wa-card">
         <div class="wa-header">
-          <div class="wa-avatar">MF</div>
+          <div class="wa-avatar"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMgAAADICAIAAAAiOjnJAAADhklEQVR42u3dMU9TURjH4fakI+ELsTs7+AVMmI2666C7GmcSVwYHZ3fC9yGE2aEJacRaoL295/zf5zepAS733Mf33NZWlneX1wvp0DVLILAElsCSwBJYAksCS2AJLAksgSWwJLAElsCSwBJYAksCS2CpUitL8LDzr6+f+ikX735Yt82Wxd/+9QxDtIE1AybIysGaxVNZYfmwOvFUTVgsrG49FREWCGsgUsG8omANSiqSVwisAFJhvIaHFUYqhlejytmBVUjV6Oc45FZYgdTo22KjylmDVVTViOferKwVKA2LqrHWoVlNtorComrENWlWkC2PCuVRoXFVe32aVWPLVihboXFVe61MLJWBZVwFrJiJJbAElsByu+A2y8SSiSWwJLA0QsO8/evm5MrVWnd6e2ZiUVV0NWyFmqRe/tfkPZ+G+fLhPOmqvP98setD/vcBPbxt2sQSWAJLYElgCSyBJYElsASWBJa6r+JPWH318df6Fz8/vUw6Fljzk9r87USX/JjHshXKPVb6uNr556McCyyZWBJYj2zbjfMUN9THPBZYKlStpxvWA+M4zy0d81hgdb0njn4sW6HAksASWAJLAktgCSwJLIElsCSwBJbAksASWHP27fvv4b4yWL2TmvraV7ZVF9bbNy+mu/zFx5WtcBIHVFWHdT+0DrUz/vVFNr8+WHVt7cPr4SdWVrWo+S6df9raZPHIqbONYHFSYO3g9YwbJqTAehovpMA66jMRPIF1gFt7eVQosASWBJbAElgSWAJLYElgCaw9Or09i7kkGeeyCrseNydXSJlYrk2mqsx7rBGvUJiqRerLZgbaFvNI5T8q7P+apapaxL/Qr9vRFUyqBKwOecWTKgSrE15FSJWDNSOvUqTyb94FlsCSwBJYAksCS2AJLAksgSWwJLAElhKq9bKZuV6MdX/cOq+fWcE01zeTjWwFE2RghZDa9m0n8Vrx5Cw8KhRYAksCS2AJLAksgSWwJLAElsCSwBJYu0r6V33r2QssqiJXtVHFVhosqoJXuFHFVg4squJXe3l3eQ1WfMd/m0ajytBKgEVVEVuNKraiHhUquxb510WzXwUTSyPDMq6qDS0TS8PCMq4KDi0TS2PCMq5qDi0TS2AJLPtg8d3QxBJYAktgSUPBcude+f7dxBJYAktgSWAJLIElgSWwBJY0CKw6P7F93Ka7RiaWwBJYKt4fibVNJimEt4EAAAAASUVORK5CYII=" alt="Marina F."></div>
           <div>
             <div class="wa-name">Marina F.</div>
             <div class="wa-status">online</div>
@@ -1117,7 +1123,7 @@
       </div>
       <div class="wa-card">
         <div class="wa-header">
-          <div class="wa-avatar">RC</div>
+          <div class="wa-avatar"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMgAAADICAIAAAAiOjnJAAAEBElEQVR42u3dTWoUURSG4c7FfTgScQ2uQNAlOHUFQlxCBFfg1C2IrsA1SHDkThw0hJAmpWlTVfec73lHIdBd3HPf/s6t/4s3364PwGMzlADEArFALIBYIBaIBRALxAKxAGKBWCAWQCwQC8QCiAVigVgAsUAsJPFECU759e7lQz/y7PMPdbvNRfjtX2c4xDZi7SATyeLE2sWnWMP6izWJT2mGtRVrWp9CDGsoViGlGuvVSqyiSrXUq4lYDZRqpld5sZop1UavwSqjI1aQVdXHWLIVJihVvS0OVhk1sUKtqjj2obIqEC0Wq2rVYagmt0LFYlXFmgwV5Ja9QtgrFFfZ9Rmqxi2tEFqhuMqulcRCjFjiqkHFJBaIBWKBWJYLllkSCxILxAKIhQqUuf3r8vqT2Try8fl7icWq0GpohUgVS1xVrInEQqRY4qpoZSQWiAVi6YPh9ZFYIBaIpQ+GV0ligVggFsJJfMPqhy8/j39cvX3RaVtTMen1WCutSW+m+TYrTfmW25rwCi2tEMRaIUIW/l9lW8SCxAKI9Y/ct3BeY0G95baIhSCyjmMdA2ObY0tbbotYU/fE6tvSCkEsgFggFogFEAvEWqLEk3rUSmKBWCAWQCwQy/q9fpUkFogFYumG4fVJT6yv33+X+2aJNbtSa899sluzi7Ve2r9+9XS96d9AqcnXCRbvj+9BeBM8UuNdOus9XuyOBDcxNsO3ld6tSU+sO3N/9sLr9IPrWSWxaoTWcv9a8OOMj4TE1SHz9q8FG05deVCAhadUycQ6bPgg1zO64WZKVTloLLH+60iEiOqQWIf4Z3QXOsc1VNbYiQVi+eFmj3qosvESK9GtoiO1xgKx8kKr7hiHuhsdsYLcqj6uYQ6MiFgRbvUYS7FzhX+l9MnETj+Pbocb6s5Ns4be8DhWxRnqt0zs1grLtcWue7Wdj7zPP2eNj8N1TqyZo6v9aYMIsabSK+T0eZBYu+sVdbVPnFi76BV4caLLZkAsEAvEAogFYoFYALFALBALIBaIBWIBxMLcZF02s/u1fjnXz/QXa9pbKnpL1lOscretuv2LUvRKEqvZY7obGFZerMZPfi+tV1Wxot4kUNGwemLFvpzCCwRYZezeVyi6YsWiVEW9Bqt0xqzEolTp6BqsEl0pYrGqQcXmaoWUatMWB6tEV2exWNWskkMtuNVTLFa1rOpgFbe6icWqxhUerOJWH7FY1b7ablhFF7HEVULNB6u4VV4sVuW4ZY2F4mKJq6jQklioLJa4SgstiYWyYomrwNCSWKgplrjKDC2JBWKBWPpgeDeUWCAWiAViAaXEsnJPXr9LLBALxAKxAGKBWCAWQCwQC8QCioiV88b2uqw3RxILxAKxEM4fKHG3iQStu1MAAAAASUVORK5CYII=" alt="Rodrigo C."></div>
           <div>
             <div class="wa-name">Rodrigo C.</div>
             <div class="wa-status">online</div>
@@ -1137,7 +1143,7 @@
       </div>
       <div class="wa-card">
         <div class="wa-header">
-          <div class="wa-avatar">JS</div>
+          <div class="wa-avatar"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMgAAADICAIAAAAiOjnJAAAEKklEQVR42u3dPXITQRRFYbvLCaROvAQCYnZADKsgYT0krAL2QERMwBJISEVKYIpy2SUZC/Wo37vfiVx2aab69fF9PX+ay92X1xfAqRlKAGKBWCAWcHKulOAwL95+3fen759eqc8+Lh0VPtUnhhFrulL0ItZEpehl8T7XqhNuh1is4haxtvKAW4NV5bZMLBBLXAktYhWa9Vi3tEIQC8TSB8O7ocQCsUAsEAsgFojlkDD5wDDoRr9FZjfkTsD+Yi2bFr0NaytWoe7T0rCGYhVd0DTTq5VYDdbIbfRqIlazw64GepUXq/GRfGm9BquMjlhBVlUfY8lWGHgiu1xbHKwyamJFP/dSa+xDZVUgWixW1arDUE1uhYrFqoo1GSrILUeFcFQorrLrM1SNW1ohtEJxlV0riYUYscRVg4pJLBALxAKxLBcssyQWJBaIBRALFSjz+NeHj7/M1i3v3z2TWKwKrYZWiFSxxFXFmkgsRIolropWRmKBWCCWPhheH4kFYoFY+mB4lSQWiAViIZyrwDF//vbnhzcvW+1rKRa9H2vSmvTvNN9l0pRvua8F79DSCkGsCRFy4PdV9kUsSCyAWP/IvoXzjAX1lvsiFoLIOo91GxjbnFvacl/EWronVt+XVghiAcQCsUAsgFgg1iFKfFOPWkksEAvEAogFYlm/16+SxAKxQCzdMLw+6Yn188fzcluWWKsrNXvuk91aXax5aX99s5s3/Rsotfg6weL99B6EN8EyYm0QWqfqjPc2cnf7aYc16Yl1b+6P1uvhB+dZVQJv/3qkfx3w44iPhMTVRebjXwdseOjKkwIsPKVKtsJt/k2vb3bHyXH0B1vGlcT63zMRIqr8GmublZbYDj0qTL56WGvsTpCCWMGhVW7UQ5WNl1iJbhUdqTUWiJUXWnXHONTd6IgV5Fb1cQ1zYETEinCrx1iKXSt8lNIXEzv9e3Q73VB3bpo19IbnsSrOUL9lYrdWWK4tdj2q7Xzmff05a3wernNirRxd7S8bRIi1lF4hl8+DxDq7XlF3+8SJdRa9Am9OdNsMiAVigVgAsUAsEAsgFogFYgHEArFALIBYWJus22bOfq9fzv0z/cVa9pGK3pL1FKvcY6se/6IUvZLEavY13Q0MKy9W429+L61XVbGi3iRQ0bB6YsW+nMILBFhl7N5XKLpixaJURb0Gq3TGrMSiVOnoGqwSXSlisapBxdZqhZRq0xYHq0RXZ7FY1aySQy241VMsVrWs6mAVt7qJxarGFR6s4lYfsVjVvtoeWEUXscRVQs0Hq7hVXixW5bhljYXiYomrqNCSWKgslrhKCy2JhbJiiavA0JJYqCmWuMoMLYkFYoFY+mB4N5RYIBaIBWIBpcSyck9ev0ssEAvEArEAYoFYIBZALBALxAKKiJXzxva6zJsjiQVigVgI5zdmB8LZUBLQHAAAAABJRU5ErkJggg==" alt="Juliana S."></div>
           <div>
             <div class="wa-name">Juliana S.</div>
             <div class="wa-status">online</div>
